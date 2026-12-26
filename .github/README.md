@@ -6,7 +6,7 @@
 
 ---
 
-> **Archived.** I'm not working on this fork anymore.
+> **Archived.** I never changed anything here, so there's nothing to keep up.
 
 This is my fork of [YouDash](https://github.com/sa4hnd/YouDash) by sa4hnd, which brings YouTube to Apple CarPlay.
 
